@@ -7,18 +7,44 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		3AE7CB282FD313C200A875F1 /* DeliveryBuildApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AE7CB272FD313C200A875F1 /* DeliveryBuildApp.swift */; };
-		3AE7CB2A2FD313C200A875F1 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AE7CB292FD313C200A875F1 /* ContentView.swift */; };
 		3AE7CB2C2FD313C500A875F1 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3AE7CB2B2FD313C500A875F1 /* Assets.xcassets */; };
 		3AE7CB2F2FD313C500A875F1 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3AE7CB2E2FD313C500A875F1 /* Preview Assets.xcassets */; };
+		3AE7CB4C2FD3140500A875F1 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AE7CB352FD3140500A875F1 /* ContentView.swift */; };
+		3AE7CB4D2FD3140500A875F1 /* AllScreensViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AE7CB382FD3140500A875F1 /* AllScreensViews.swift */; };
+		3AE7CB4E2FD3140500A875F1 /* SplashView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AE7CB3A2FD3140500A875F1 /* SplashView.swift */; };
+		3AE7CB4F2FD3140500A875F1 /* TasksAndCalendarViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AE7CB3C2FD3140500A875F1 /* TasksAndCalendarViews.swift */; };
+		3AE7CB502FD3140500A875F1 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AE7CB3E2FD3140500A875F1 /* DashboardView.swift */; };
+		3AE7CB512FD3140500A875F1 /* TasksAndCalendarViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AE7CB3F2FD3140500A875F1 /* TasksAndCalendarViews.swift */; };
+		3AE7CB522FD3140500A875F1 /* OrdersView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AE7CB412FD3140500A875F1 /* OrdersView.swift */; };
+		3AE7CB532FD3140500A875F1 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AE7CB432FD3140500A875F1 /* OnboardingView.swift */; };
+		3AE7CB542FD3140500A875F1 /* DeliveryBuildApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AE7CB452FD3140500A875F1 /* DeliveryBuildApp.swift */; };
+		3AE7CB552FD3140500A875F1 /* DesignSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AE7CB462FD3140500A875F1 /* DesignSystem.swift */; };
+		3AE7CB562FD3140500A875F1 /* Delivery_BuildApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AE7CB472FD3140500A875F1 /* Delivery_BuildApp.swift */; };
+		3AE7CB572FD3140500A875F1 /* ViewModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AE7CB492FD3140500A875F1 /* ViewModels.swift */; };
+		3AE7CB582FD3140500A875F1 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AE7CB4B2FD3140500A875F1 /* Models.swift */; };
+		3AE7CB5C2FD316C700A875F1 /* codemagic.yaml in Resources */ = {isa = PBXBuildFile; fileRef = 3AE7CB5B2FD316C600A875F1 /* codemagic.yaml */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		3AE7CB242FD313C200A875F1 /* DeliveryBuild.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DeliveryBuild.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		3AE7CB272FD313C200A875F1 /* DeliveryBuildApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeliveryBuildApp.swift; sourceTree = "<group>"; };
-		3AE7CB292FD313C200A875F1 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		3AE7CB2B2FD313C500A875F1 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		3AE7CB2E2FD313C500A875F1 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		3AE7CB352FD3140500A875F1 /* ContentView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = ContentView.swift; path = "Preview Content/ContentView.swift"; sourceTree = "<group>"; };
+		3AE7CB382FD3140500A875F1 /* AllScreensViews.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AllScreensViews.swift; sourceTree = "<group>"; };
+		3AE7CB3A2FD3140500A875F1 /* SplashView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SplashView.swift; sourceTree = "<group>"; };
+		3AE7CB3C2FD3140500A875F1 /* TasksAndCalendarViews.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = TasksAndCalendarViews.swift; sourceTree = "<group>"; };
+		3AE7CB3E2FD3140500A875F1 /* DashboardView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		3AE7CB3F2FD3140500A875F1 /* TasksAndCalendarViews.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = TasksAndCalendarViews.swift; sourceTree = "<group>"; };
+		3AE7CB412FD3140500A875F1 /* OrdersView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = OrdersView.swift; sourceTree = "<group>"; };
+		3AE7CB432FD3140500A875F1 /* OnboardingView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		3AE7CB452FD3140500A875F1 /* DeliveryBuildApp.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DeliveryBuildApp.swift; sourceTree = "<group>"; };
+		3AE7CB462FD3140500A875F1 /* DesignSystem.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DesignSystem.swift; sourceTree = "<group>"; };
+		3AE7CB472FD3140500A875F1 /* Delivery_BuildApp.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Delivery_BuildApp.swift; sourceTree = "<group>"; };
+		3AE7CB492FD3140500A875F1 /* ViewModels.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ViewModels.swift; sourceTree = "<group>"; };
+		3AE7CB4B2FD3140500A875F1 /* Models.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		3AE7CB592FD3142900A875F1 /* DeliveryBuild.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = DeliveryBuild.entitlements; sourceTree = "<group>"; };
+		3AE7CB5A2FD3142B00A875F1 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		3AE7CB5B2FD316C600A875F1 /* codemagic.yaml */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.yaml; path = codemagic.yaml; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -35,6 +61,7 @@
 		3AE7CB1B2FD313C100A875F1 = {
 			isa = PBXGroup;
 			children = (
+				3AE7CB5B2FD316C600A875F1 /* codemagic.yaml */,
 				3AE7CB262FD313C200A875F1 /* DeliveryBuild */,
 				3AE7CB252FD313C200A875F1 /* Products */,
 			);
@@ -51,8 +78,14 @@
 		3AE7CB262FD313C200A875F1 /* DeliveryBuild */ = {
 			isa = PBXGroup;
 			children = (
-				3AE7CB272FD313C200A875F1 /* DeliveryBuildApp.swift */,
-				3AE7CB292FD313C200A875F1 /* ContentView.swift */,
+				3AE7CB5A2FD3142B00A875F1 /* Info.plist */,
+				3AE7CB592FD3142900A875F1 /* DeliveryBuild.entitlements */,
+				3AE7CB442FD3140500A875F1 /* App */,
+				3AE7CB352FD3140500A875F1 /* ContentView.swift */,
+				3AE7CB472FD3140500A875F1 /* Delivery_BuildApp.swift */,
+				3AE7CB4A2FD3140500A875F1 /* Models */,
+				3AE7CB482FD3140500A875F1 /* ViewModels */,
+				3AE7CB362FD3140500A875F1 /* Views */,
 				3AE7CB2B2FD313C500A875F1 /* Assets.xcassets */,
 				3AE7CB2D2FD313C500A875F1 /* Preview Content */,
 			);
@@ -65,6 +98,93 @@
 				3AE7CB2E2FD313C500A875F1 /* Preview Assets.xcassets */,
 			);
 			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		3AE7CB362FD3140500A875F1 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				3AE7CB372FD3140500A875F1 /* Settings */,
+				3AE7CB392FD3140500A875F1 /* Splash */,
+				3AE7CB3B2FD3140500A875F1 /* Tasks */,
+				3AE7CB3D2FD3140500A875F1 /* Dashboard */,
+				3AE7CB3F2FD3140500A875F1 /* TasksAndCalendarViews.swift */,
+				3AE7CB402FD3140500A875F1 /* Orders */,
+				3AE7CB422FD3140500A875F1 /* Onboarding */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		3AE7CB372FD3140500A875F1 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				3AE7CB382FD3140500A875F1 /* AllScreensViews.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		3AE7CB392FD3140500A875F1 /* Splash */ = {
+			isa = PBXGroup;
+			children = (
+				3AE7CB3A2FD3140500A875F1 /* SplashView.swift */,
+			);
+			path = Splash;
+			sourceTree = "<group>";
+		};
+		3AE7CB3B2FD3140500A875F1 /* Tasks */ = {
+			isa = PBXGroup;
+			children = (
+				3AE7CB3C2FD3140500A875F1 /* TasksAndCalendarViews.swift */,
+			);
+			path = Tasks;
+			sourceTree = "<group>";
+		};
+		3AE7CB3D2FD3140500A875F1 /* Dashboard */ = {
+			isa = PBXGroup;
+			children = (
+				3AE7CB3E2FD3140500A875F1 /* DashboardView.swift */,
+			);
+			path = Dashboard;
+			sourceTree = "<group>";
+		};
+		3AE7CB402FD3140500A875F1 /* Orders */ = {
+			isa = PBXGroup;
+			children = (
+				3AE7CB412FD3140500A875F1 /* OrdersView.swift */,
+			);
+			path = Orders;
+			sourceTree = "<group>";
+		};
+		3AE7CB422FD3140500A875F1 /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				3AE7CB432FD3140500A875F1 /* OnboardingView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		3AE7CB442FD3140500A875F1 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				3AE7CB452FD3140500A875F1 /* DeliveryBuildApp.swift */,
+				3AE7CB462FD3140500A875F1 /* DesignSystem.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		3AE7CB482FD3140500A875F1 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				3AE7CB492FD3140500A875F1 /* ViewModels.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		3AE7CB4A2FD3140500A875F1 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				3AE7CB4B2FD3140500A875F1 /* Models.swift */,
+			);
+			path = Models;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -99,6 +219,7 @@
 				TargetAttributes = {
 					3AE7CB232FD313C200A875F1 = {
 						CreatedOnToolsVersion = 13.4.1;
+						LastSwiftMigration = 1340;
 					};
 				};
 			};
@@ -125,6 +246,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				3AE7CB5C2FD316C700A875F1 /* codemagic.yaml in Resources */,
 				3AE7CB2F2FD313C500A875F1 /* Preview Assets.xcassets in Resources */,
 				3AE7CB2C2FD313C500A875F1 /* Assets.xcassets in Resources */,
 			);
@@ -137,8 +259,19 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				3AE7CB2A2FD313C200A875F1 /* ContentView.swift in Sources */,
-				3AE7CB282FD313C200A875F1 /* DeliveryBuildApp.swift in Sources */,
+				3AE7CB522FD3140500A875F1 /* OrdersView.swift in Sources */,
+				3AE7CB582FD3140500A875F1 /* Models.swift in Sources */,
+				3AE7CB4D2FD3140500A875F1 /* AllScreensViews.swift in Sources */,
+				3AE7CB542FD3140500A875F1 /* DeliveryBuildApp.swift in Sources */,
+				3AE7CB4C2FD3140500A875F1 /* ContentView.swift in Sources */,
+				3AE7CB502FD3140500A875F1 /* DashboardView.swift in Sources */,
+				3AE7CB512FD3140500A875F1 /* TasksAndCalendarViews.swift in Sources */,
+				3AE7CB572FD3140500A875F1 /* ViewModels.swift in Sources */,
+				3AE7CB552FD3140500A875F1 /* DesignSystem.swift in Sources */,
+				3AE7CB532FD3140500A875F1 /* OnboardingView.swift in Sources */,
+				3AE7CB4E2FD3140500A875F1 /* SplashView.swift in Sources */,
+				3AE7CB4F2FD3140500A875F1 /* TasksAndCalendarViews.swift in Sources */,
+				3AE7CB562FD3140500A875F1 /* Delivery_BuildApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -264,11 +397,15 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = DeliveryBuild/DeliveryBuild.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"DeliveryBuild/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = DeliveryBuild/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Allow to use your camera in this application";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -279,9 +416,10 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.nastingbuilding.DeliveryBuild;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.nastingbuilding.Delivery-Build";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
@@ -292,11 +430,15 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = DeliveryBuild/DeliveryBuild.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"DeliveryBuild/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = DeliveryBuild/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Allow to use your camera in this application";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -307,7 +449,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.nastingbuilding.DeliveryBuild;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.nastingbuilding.Delivery-Build";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
